@@ -1,0 +1,4 @@
+sain baina uu
+java file handling
+  олон   зайтай   мөр
+file exception example

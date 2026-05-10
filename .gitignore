@@ -1,0 +1,5 @@
+*.class
+output.txt
+.DS_Store
+desc.txt
+*.odt
